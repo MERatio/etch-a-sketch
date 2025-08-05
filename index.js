@@ -4,8 +4,16 @@ let gridSize = 16;
 const domChangeGridSizeBtn = document.querySelector('#changeGridSizeBtn');
 const domGridContainer = document.querySelector('#gridContainer');
 
+function getRandomInt(min, max) {
+  return Math.floor(Math.random() * (max - min + 1)) + min;
+}
+
 function handleCellHover(e) {
-  e.currentTarget.style.backgroundColor = '#7f8c8d';
+  const randomColor = `rgb(${getRandomInt(0, 255)}, ${getRandomInt(
+    0,
+    255
+  )}, ${getRandomInt(0, 255)})`;
+  e.currentTarget.style.backgroundColor = randomColor;
 }
 
 function generateGrid(gridSize) {
