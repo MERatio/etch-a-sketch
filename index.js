@@ -13,6 +13,9 @@ function generateGrid(gridSize) {
     for (let j = 0; j < gridSize; j++) {
       const domCell = document.createElement('div');
       domCell.classList.add('cell');
+      domCell.addEventListener('mouseenter', () => {
+        domCell.style.backgroundColor = '#7f8c8d';
+      });
       domRow.appendChild(domCell);
     }
     domGrid.appendChild(domRow);
