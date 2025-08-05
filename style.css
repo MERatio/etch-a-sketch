@@ -1,0 +1,38 @@
+:root {
+  --cell-border-color: #7f8c8d;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  /* https://uigradients.com/#Zinc */
+  background: linear-gradient(to right, #ada996, #f2f2f2, #dbdbdb, #eaeaea);
+}
+
+.grid-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.grid {
+  width: 100%;
+  max-width: 720px;
+  border: 1px solid var(--cell-border-color);
+}
+
+.row {
+  display: flex;
+}
+
+.cell {
+  flex: 1;
+  aspect-ratio: 1 / 1;
+  background-color: #fff;
+  border: 1px solid var(--cell-border-color);
+}
