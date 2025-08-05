@@ -9,11 +9,20 @@ function getRandomInt(min, max) {
 }
 
 function handleCellHover(e) {
-  const randomColor = `rgb(${getRandomInt(0, 255)}, ${getRandomInt(
-    0,
-    255
-  )}, ${getRandomInt(0, 255)})`;
-  e.currentTarget.style.backgroundColor = randomColor;
+  const domCell = e.currentTarget;
+  if (domCell.style.backgroundColor === '') {
+    const randomColor = `rgb(${getRandomInt(0, 255)}, ${getRandomInt(
+      0,
+      255
+    )}, ${getRandomInt(0, 255)})`;
+    domCell.style.backgroundColor = randomColor;
+    domCell.style.opacity = 0.1;
+  } else {
+    const numCellOpacity = parseFloat(domCell.style.opacity);
+    if (numCellOpacity < 1) {
+      domCell.style.opacity = numCellOpacity + 0.1;
+    }
+  }
 }
 
 function generateGrid(gridSize) {

@@ -35,6 +35,7 @@ body {
 
 .grid {
   border: 1px solid var(--cell-border-color);
+  background-color: #fff;
 }
 
 .row {
@@ -44,6 +45,5 @@ body {
 .cell {
   flex: 1;
   aspect-ratio: 1 / 1;
-  background-color: #fff;
   border: 1px solid var(--cell-border-color);
 }
